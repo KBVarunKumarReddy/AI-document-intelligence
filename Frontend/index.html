@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Document Intelligence</title>
+   <link rel="stylesheet" href="/static/style.css">
+</head>
+
+    <body>
+
+    <header>
+        <h1>AI Document Intelligence</h1>
+        <p>Smart PDF Analysis & Chat Assistant</p>
+    </header>
+
+    <div class="container">
+
+        <div class="upload-box">
+            <h2>Upload Your Document</h2>
+
+            <p>Select a PDF file to analyze and chat with AI.</p>
+
+            <input type="file" id="pdfFile" accept=".pdf">
+
+            <br><br>
+
+            <button onclick="uploadPDF()">Upload PDF</button>
+
+            <p id="uploadStatus"></p>
+        </div>
+
+        <br>
+
+        <div class="upload-box">
+            <h2>Chat With Your Document</h2>
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask something about your PDF..."
+            >
+
+            <br><br>
+
+            <button onclick="sendQuestion()">Ask AI</button>
+
+            <p id="answer"></p>
+        </div>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
